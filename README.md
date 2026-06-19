@@ -4,6 +4,7 @@
 
 Data Engineer with nearly 2 years of experience in AWS, Python automation, ETL pipeline development, cloud migration, and scalable data processing solutions.
 
+
 Experienced in building cloud-based ETL workflows, automating operational processes, optimizing large-scale data pipelines, and developing analytics platforms using Python, SQL, Spark, and AWS services.
 
 Currently focused on expanding expertise in:
